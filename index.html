@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electromaker – Maker Community</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --nav-bg: #0f324f;
+      --accent: #00c66a;
+      --muted: #6e7c8a;
+      --hero-blue: #0055ff;
+    }
+    body {
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: #1b2938;
+      background-color: #fff;
+    }
+    .top-banner {
+      background: var(--accent);
+      color: #fff;
+      text-align: center;
+      padding: 0.6rem 0;
+      font-size: 0.9rem;
+    }
+    .navbar-custom {
+      background: var(--nav-bg);
+    }
+    .navbar-custom .navbar-brand {
+      color: #fff;
+      font-weight: 700;
+    }
+    .navbar-custom .navbar-brand .text-accent {
+      color: var(--accent);
+    }
+    .navbar-custom .nav-link {
+      color: #e2e8f0;
+    }
+    .navbar-custom .nav-link:hover {
+      color: #fff;
+    }
+    .search-bar {
+      max-width: 380px;
+      width: 100%;
+    }
+    .search-bar input {
+      border-radius: 40px;
+      padding: 0.45rem 1rem;
+    }
+    .search-bar button {
+      border-radius: 0 40px 40px 0;
+    }
+    .subnav {
+      background: #f9fafb;
+      padding: 0.8rem 0;
+    }
+    .subnav a {
+      color: var(--muted);
+      margin: 0 1rem;
+      font-weight: 500;
+      text-decoration: none;
+    }
+    .subnav a:hover {
+      color: #000;
+    }
+    .hero {
+      padding: 4rem 0;
+      text-align: center;
+    }
+    .hero .title {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      font-weight: 600;
+      margin-bottom: 0.8rem;
+    }
+    .hero .title .highlight {
+      color: var(--hero-blue);
+    }
+    .categories {
+      padding: 2rem 0;
+    }
+    .categories img {
+      max-width: 160px;
+      margin: 0 auto 1rem;
+      display: block;
+    }
+    .categories .label {
+      color: #2c3e50;
+      font-weight: 500;
+    }
+    @media (max-width: 767px) {
+      .search-bar {
+        max-width: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top banner -->
+  <div class="top-banner">
+    <p class="mb-0">We typically ship your components the same day*</p>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-custom">
+    <div class="container">
+      <a class="navbar-brand" href="#">electro<span class="text-accent">{maker}</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Platforms</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Project Hub</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Videos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2">
+          <form class="d-flex me-2 search-bar" role="search">
+            <input class="form-control me-1" type="search" placeholder="Search for a product or part number">
+            <button class="btn btn-outline-light" type="submit"><i class="bi bi-search"></i></button>
+          </form>
+          <a class="btn btn-link text-light me-2" href="#">Login</a>
+          <a class="btn btn-success me-2" href="#">Join us</a>
+          <a class="btn btn-link text-light fs-5" href="#"><i class="bi bi-cart"></i></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Sub navigation (Categories/Brands/Help) -->
+  <div class="subnav text-center">
+    <div class="container d-flex justify-content-center">
+      <a href="#">Categories</a>
+      <a href="#">Brands</a>
+      <a href="#">FAQs</a>
+      <a href="#">Help & Support</a>
+    </div>
+  </div>
+
+  <!-- Hero section -->
+  <section class="hero">
+    <div class="container">
+      <h2 class="title">Much more than a component shop we’re a</h2>
+      <h1 class="title"><span class="highlight">Maker Community</span></h1>
+    </div>
+  </section>
+
+  <!-- Categories section -->
+  <section class="categories">
+    <div class="container">
+      <div class="row text-center gy-4">
+        <div class="col-6 col-md-3">
+          <img src="https://www.electromaker.io/images/home/category-images/adafruit-accessories.png" alt="Adafruit Accessories">
+          <div class="label">Adafruit Accessories</div>
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="https://www.electromaker.io/images/home/category-images/sparkfun-accessories.png" alt="Sparkfun Accessories">
+          <div class="label">Sparkfun Accessories</div>
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="https://www.electromaker.io/images/home/category-images/raspberry-pi-accessories.png" alt="Raspberry Pi Accessories">
+          <div class="label">Raspberry Pi Accessories</div>
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="https://www.electromaker.io/images/home/category-images/dfrobot-accessories.png" alt="DFRobot Accessories">
+          <div class="label">DFRobot Accessories</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- New & Trending Section -->
+<section class="trending py-5 bg-light">
+  <div class="container">
+    <h2 class="fw-semibold mb-4">New & Trending</h2>
+
+    <div class="row g-4">
+      <!-- Card 1 -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl">
+        <div class="card h-100 shadow-sm border-0 rounded-4 p-3">
+          <small class="text-muted">Development Boards & Kits - ARM</small>
+          <h6 class="mt-2">Arduino Nano R4</h6>
+          <p class="fw-semibold text-primary">$12.33</p>
+          <img src="https://www.mouser.com/Images/arduino/lrg/ABX00142_SPL.JPG" class="img-fluid rounded-3 mt-auto" alt="Arduino Nano R4">
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl">
+        <div class="card h-100 shadow-sm border-0 rounded-4 p-3">
+          <small class="text-muted">Accelerator Cards</small>
+          <h6 class="mt-2">eGPU with NVidia Quadro RTX A500 Embedded Graphics</h6>
+          <p class="fw-semibold text-primary">$531.99</p>
+          <img src="https://www.electromaker.io/uploads/media-library/914772/Pocket-AI-1.jpg" class="img-fluid rounded-3 mt-auto" alt="eGPU with NVidia Quadro RTX A500">
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl">
+        <div class="card h-100 shadow-sm border-0 rounded-4 p-3">
+          <small class="text-muted">Multiple Function Sensor Development Tools</small>
+          <h6 class="mt-2">Thingy:91 X Cellular IoT Prototyping Platform for nRF9151 supporting LTE-M, NB-IoT and GPS</h6>
+          <p class="fw-semibold text-primary">$99.00</p>
+          <img src="https://www.mouser.com/Images/nordicsemiconductor/lrg/THINGY91X_SPL.jpg" class="img-fluid rounded-3 mt-auto" alt="Thingy91 X Cellular IoT">
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl">
+        <div class="card h-100 shadow-sm border-0 rounded-4 p-3">
+          <small class="text-muted">Camera Development Tools</small>
+          <h6 class="mt-2">MEMENTO - Python Programmable DIY Camera - Bare Board</h6>
+          <p class="fw-semibold text-primary">$34.95</p>
+          <img src="https://www.electromaker.io/uploads/media-library/913446/memento-python-programmable-diy-camera-bare-board-product_images_additional-1.jpg" class="img-fluid rounded-3 mt-auto" alt="MEMENTO Camera">
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl">
+        <div class="card h-100 shadow-sm border-0 rounded-4 p-3">
+          <small class="text-muted">Multiprotocol Development Tools</small>
+          <h6 class="mt-2">ESP32-S3-BOX-3 Next-Generation Development Tool</h6>
+          <p class="fw-semibold text-primary">$43.75</p>
+          <img src="https://www.electromaker.io/uploads/media-library/911917/ESP32-S3-BOX-3-espressif-landscape.jpg" class="img-fluid rounded-3 mt-auto" alt="ESP32-S3-BOX-3">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Raspberry Pi Product Section -->
+<section class="product-section py-5 bg-light">
+  <div class="container">
+
+    <!-- Brand Header -->
+    <div class="d-flex align-items-center mb-4">
+      <img src="https://upload.wikimedia.org/wikipedia/en/c/cb/Raspberry_Pi_Logo.svg" alt="Raspberry Pi" height="40" class="me-2">
+      <h4 class="fw-bold mb-0">Raspberry Pi</h4>
+    </div>
+
+    <!-- Product Cards -->
+    <div class="row g-4">
+
+      <!-- Product 1 -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+        <div class="card border-0 shadow-sm h-100 rounded-4">
+          <img src="https://www.mouser.com/Images/raspberrypi/lrg/SC0012_SPL.jpg" class="card-img-top p-3" alt="RPI Official Case">
+          <div class="card-body">
+            <small class="text-muted">Modules Accessories</small>
+            <h6 class="fw-semibold mt-1">RPI Official Case V2 for Pi 3 (Red/White)</h6>
+            <p class="text-primary fw-bold mb-0">$5.00</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+        <div class="card border-0 shadow-sm h-100 rounded-4">
+          <img src="https://www.mouser.com/Images/raspberrypi/lrg/SC0146_SPL.jpg" class="card-img-top p-3" alt="Compute Module">
+          <div class="card-body">
+            <small class="text-muted">System-On-Modules - SOM</small>
+            <h6 class="fw-semibold mt-1">Compute Module CM3+/8GB</h6>
+            <p class="text-primary fw-bold mb-0">$30.00</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+        <div class="card border-0 shadow-sm h-100 rounded-4">
+          <img src="https://www.mouser.com/Images/raspberrypi/lrg/SC0667_SPL.jpg" class="card-img-top p-3" alt="Compute Module 4 Rev5">
+          <div class="card-body">
+            <small class="text-muted">System-On-Modules - SOM</small>
+            <h6 class="fw-semibold mt-1">CM4108016 - Compute Module 4 Rev5</h6>
+            <p class="text-primary fw-bold mb-0">$90.00</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+        <div class="card border-0 shadow-sm h-100 rounded-4">
+          <img src="https://www.mouser.com/Images/raspberrypi/lrg/SC0198_SPL.jpg" class="card-img-top p-3" alt="RPI Keyboard">
+          <div class="card-body">
+            <small class="text-muted">Input Devices</small>
+            <h6 class="fw-semibold mt-1">RPI-KYB DE (Black/Grey)</h6>
+            <p class="text-primary fw-bold mb-0">$17.00</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+        <div class="card border-0 shadow-sm h-100 rounded-4">
+          <img src="https://www.mouser.com/Images/raspberrypi/lrg/SC0326_SPL.jpg" class="card-img-top p-3" alt="CM4IO Board">
+          <div class="card-body">
+            <small class="text-muted">Development Boards & Kits - ARM</small>
+            <h6 class="fw-semibold mt-1">CM4IO</h6>
+            <p class="text-primary fw-bold mb-0">$35.00</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  
+</section>
+
+<!-- Footer -->
+<footer class="bg-light pt-5 pb-4 border-top">
+  <div class="container">
+    <div class="row gy-4">
+
+      <!-- Electromaker -->
+      <div class="col-6 col-md-2">
+        <h6 class="fw-bold mb-3">Electromaker</h6>
+        <ul class="list-unstyled text-muted">
+          <li><a href="#" class="text-decoration-none text-dark">Our Mission</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Blog</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Platforms</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Project Hub</a></li>
+          
+        </ul>
+      </div>
+
+      <!-- Shop -->
+      <div class="col-6 col-md-2">
+        <h6 class="fw-bold mb-3">Shop</h6>
+        <ul class="list-unstyled text-muted">
+          <li><a href="#" class="text-decoration-none text-dark">Login</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Sign up</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">All Brands</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">FAQs</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Shipping</a></li>
+        </ul>
+      </div>
+
+      <!-- Trending Brands -->
+      <div class="col-6 col-md-2">
+        <h6 class="fw-bold mb-3">Trending Brands</h6>
+        <ul class="list-unstyled text-muted">
+          <li><a href="#" class="text-decoration-none text-dark">All</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Adafruit</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">M5Stack</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">DFRobot</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Raspberry Pi</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">STMicroelectronics</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Arduino</a></li>
+        </ul>
+      </div>
+
+      <!-- Popular Categories -->
+      <div class="col-6 col-md-3">
+        <h6 class="fw-bold mb-3">Popular Categories</h6>
+        <ul class="list-unstyled text-muted">
+          <li><a href="#" class="text-decoration-none text-dark">All</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Adafruit Accessories</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Raspberry Pi Accessories</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">DFRobot Accessories</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Single Board Computers</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Embedded Box Computers</a></li>
+          
+        </ul>
+      </div>
+
+      <!-- Legal -->
+      <div class="col-6 col-md-2">
+        <h6 class="fw-bold mb-3">Legal information</h6>
+        <ul class="list-unstyled text-muted">
+          <li><a href="#" class="text-decoration-none text-dark">Privacy Policy</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Cookie Policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-6 col-md-3">
+        <h6 class="fw-bold mb-3">Get in touch</h6>
+        <ul class="list-unstyled text-muted">
+          <li><a href="#" class="text-decoration-none text-dark">Contact Form</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Discord</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Join Our Community</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Newsletter</a></li>
+        </ul>
+
+        <!-- Social Icons -->
+        <div class="d-flex gap-3 mt-3">
+          <a href="#" class="text-dark fs-4"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="text-dark fs-4"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-dark fs-4"><i class="bi bi-youtube"></i></a>
+          <a href="#" class="text-dark fs-4"><i class="bi bi-tiktok"></i></a>
+          <a href="#" class="text-dark fs-4"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-dark fs-4"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="text-center mt-5 text-muted small">
+      © 2025 Electromaker. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
